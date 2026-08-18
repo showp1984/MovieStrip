@@ -26,7 +26,7 @@ cargo build --release
 ./target/release/moviestrip tests/fixtures/orange_blue.mp4 -o /tmp/ob.strip.png --json -v --no-hwaccel
 ```
 
-The first `extract_synth` / CLI run encodes `tests/fixtures/orange_blue.mp4` (libx264, mpeg4 fallback). That file is gitignored; `.gitkeep` keeps the directory.
+Integration tests synthesize clips under the process temp directory (not `tests/fixtures/`) so the `cli` and `extract_synth` crates cannot clobber each other. Encoding tries libx264 then mpeg4.
 
 ## Layout
 
