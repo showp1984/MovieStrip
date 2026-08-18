@@ -1,0 +1,11 @@
+/target
+/.grok/
+/run.sh
+**/*.rs.bk
+.DS_Store
+*.strip.png
+*.strip.svg
+*.strip.json
+/tests/fixtures/*.mp4
+/tests/fixtures/*.mkv
+/tests/fixtures/*.webm

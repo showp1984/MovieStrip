@@ -1,0 +1,28 @@
+[package]
+name = "moviestrip"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.76"
+authors = ["Dennis Rassmann <showp1984@gmail.com>"]
+description = "Turn any video into a 1px-per-second prominent-color barcode"
+license = "MIT"
+readme = "README.md"
+keywords = ["video", "ffmpeg", "color", "barcode", "movie"]
+categories = ["command-line-utilities", "multimedia::video"]
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive", "cargo"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
+serde_json = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
+strip = true
