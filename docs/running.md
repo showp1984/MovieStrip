@@ -112,6 +112,8 @@ On macOS, workers try `-hwaccel videotoolbox` and retry that slice in software i
 
 ### Examples
 
+A checked-in strip of [Big Buck Bunny](https://peach.blender.org/) (CC BY 3.0) is in [`examples/big-buck-bunny.strip.png`](../examples/big-buck-bunny.strip.png).
+
 ```bash
 # typical film
 moviestrip ~/Movies/Avatar-TheWayOfWater.mkv --json -v

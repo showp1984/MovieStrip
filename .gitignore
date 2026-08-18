@@ -6,6 +6,9 @@
 *.strip.png
 *.strip.svg
 *.strip.json
+!/examples/*.strip.png
+/examples/*.mp4
+/examples/*.zip
 /tests/fixtures/*.mp4
 /tests/fixtures/*.mkv
 /tests/fixtures/*.webm

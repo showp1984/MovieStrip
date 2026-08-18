@@ -56,11 +56,23 @@ moviestrip <INPUT> [-o out.png] [--height 160] [--fps 1] [--workers N] [--thumb 
 
 ## Example
 
+[Big Buck Bunny](https://peach.blender.org/) (Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)) — one column per second, 9:56 → 596×80:
+
+![MovieStrip of Big Buck Bunny](examples/big-buck-bunny.strip.png)
+
+Sky and meadow greens, then the forest night, then the closing sky. Generated with:
+
 ```bash
-moviestrip avatar.mkv --json --svg
+moviestrip --fast --height 80 -o examples/big-buck-bunny.strip.png BigBuckBunny_320x180.mp4
 ```
 
-Writes `avatar.strip.png`, plus `avatar.strip.svg` and `avatar.strip.json` next to it. On success the PNG path is printed to stdout.
+On your own files:
+
+```bash
+moviestrip movie.mkv --json --svg
+```
+
+Writes `movie.strip.png` next to the input (plus `.svg` / `.json` if requested). The PNG path is printed to stdout.
 
 ## How it works
 
